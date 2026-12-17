@@ -84,6 +84,7 @@ alias cl="claude"
 alias myip="curl -s https://ipinfo.io/ip"
 alias ports="lsof -iTCP -sTCP:LISTEN -n -P"
 alias flushdns="sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder"
+alias bu="brew upgrade"
 
 # ----------------------------------------------------------------------
 # 8. Git Shortcuts
